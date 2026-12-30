@@ -29,5 +29,3 @@ In five simulated interruptions, the previous copy remained recoverable. Each fa
 [Run the recovery demo](https://github.com/CaioFARJ/VaultGuard#try-the-demo) · [Review the measurements](https://github.com/CaioFARJ/VaultGuard/blob/v1.0.0/docs/experiments.md)
 
 ---
-
-I use AI coding tools for implementation, testing and documentation. Each project links to the code and checks behind the results.
